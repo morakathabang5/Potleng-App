@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POTLENG Digital Wallet - Welcome</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(135deg, #007bff, #0056b3);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .landing-container {
+      text-align: center;
+      padding: 50px 20px;
+      color: white;
+      max-width: 600px;
+    }
+
+    .wallet-icon {
+      margin-bottom: 20px;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .landing-container h1 {
+      font-size: 2.5em;
+      margin: 10px 0;
+      font-weight: bold;
+    }
+
+    .landing-container p {
+      font-size: 1.2em;
+      font-style: italic;
+      margin: 10px 0 30px 0;
+      opacity: 0.9;
+    }
+
+    .tagline {
+      font-size: 1.1em;
+      margin: 20px 0 40px 0;
+      line-height: 1.6;
+    }
+
+    .action-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 15px 40px;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background-color: #28a745;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background-color: #218838;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .btn-secondary {
+      background-color: white;
+      color: #007bff;
+    }
+
+    .btn-secondary:hover {
+      background-color: #f0f0f0;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .features {
+      margin-top: 50px;
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .feature-card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 150px;
+      backdrop-filter: blur(10px);
+    }
+
+    .feature-card h3 {
+      font-size: 2em;
+      margin: 0 0 10px 0;
+    }
+
+    .feature-card p {
+      font-size: 0.9em;
+      margin: 0;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="landing-container">
+    <!-- Logo -->
+    <img src="https://cdn-icons-png.flaticon.com/512/743/743007.png" 
+         alt="Wallet Icon" 
+         class="wallet-icon" 
+         width="120" />
+
+    <!-- Main Heading -->
+    <h1>POTLENG Digital Wallet</h1>
+    <p>Sepache sa Bophelo</p>
+
+    <!-- Tagline -->
+    <div class="tagline">
+      Store all your cards securely in one place.<br>
+      Banking, Loyalty, Membership & Personal Cards.
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="action-buttons">
+      <button onclick="showAuthOptions()" class="btn btn-primary">Continue</button>
+    </div>
+
+    <!-- Auth Options (Initially Hidden) -->
+    <div id="auth-options" style="display: none; margin-top: 30px;">
+      <div class="action-buttons">
+        <a href="login.html" class="btn btn-primary">Login</a>
+        <a href="register.html" class="btn btn-secondary">Sign Up</a>
+      </div>
+    </div>
+
+    <!-- Features -->
+    <div class="features">
+      <div class="feature-card">
+        <h3>🔐</h3>
+        <p>Secure & Encrypted</p>
+      </div>
+      <div class="feature-card">
+        <h3>💳</h3>
+        <p>All Cards in One Place</p>
+      </div>
+      <div class="feature-card">
+        <h3>📱</h3>
+        <p>Easy to Use</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showAuthOptions() {
+      document.getElementById('auth-options').style.display = 'block';
+      event.target.style.display = 'none';
+    }
+  </script>
+</body>
+</html>
